@@ -1,0 +1,17 @@
+/*put js for admin styles */
+
+
+fieldset.collapsed h2 {
+    background: #79aec8;
+    color: #fff;
+}
+
+fieldset.collapsed .collapse-toggle {
+    background: transparent;
+    display: inline;
+    color: #991b1b;
+}
+
+fieldset .collapse-toggle {
+    color: #991b1b;
+}

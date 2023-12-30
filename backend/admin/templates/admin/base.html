@@ -1,0 +1,7 @@
+{% extends 'admin/base.html' %}
+{% load static %}
+{% block extrahead %}
+    {{ block.super }}
+    <script type="module" src="{% static 'js/js_file.js' %}"></script>
+    <link rel="stylesheet" href="{% static 'admin_styles.css' %}">
+{% endblock %}

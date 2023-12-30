@@ -1,0 +1,2345 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-08-29 15:59+0300\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || "
+"(n%100>=11 && n%100<=14)? 2 : 3);\n"
+
+#: admin/__init__.py:13
+msgid "WIZ"
+msgstr "WIZ"
+
+#: admin/__init__.py:14
+msgid "Панель управления"
+msgstr "Панель управления"
+
+#: admin/templates/transport/multi_list_filter.html:2
+#, python-format
+msgid " By %(filter_title)s "
+msgstr "По %(filter_title)s"
+
+#: api/exceptions/gdpr_exceptions.py:8
+msgid "Пользователь, использует транспорт."
+msgstr "Пользователь, использует транспорт."
+
+#: api/exceptions/payment_exceptions.py:8
+msgid "Карта не содержит денежных средств."
+msgstr "Карта не содержит денежных средств."
+
+#: api/exceptions/payment_exceptions.py:14
+msgid "При старте поездки не было предавторизации."
+msgstr "При старте поездки не было предавторизации."
+
+#: api/exceptions/payment_exceptions.py:20
+msgid "Вы еще не заплатили за поездку."
+msgstr "Вы еще не заплатили за поездку."
+
+#: api/exceptions/payment_exceptions.py:26
+msgid "Транзакция не имеет идентификатора поездки."
+msgstr "Транзакция не имеет идентификатора поездки."
+
+#: api/exceptions/payment_exceptions.py:32
+msgid "Транспорт не предоплачен."
+msgstr "Транспорт не предоплачен."
+
+#: api/exceptions/payment_exceptions.py:38
+#, fuzzy
+#| msgid "Транспорт не оплачивается пользователем"
+msgid "Платеж обрабатывается, попробуйте позже."
+msgstr "Транспорт не оплачивается пользователем"
+
+#: api/exceptions/payment_exceptions.py:44
+msgid "Платеж был неуспешный или же отменен"
+msgstr "Платеж был неуспешный или же отменен"
+
+#: api/exceptions/payment_exceptions.py:50
+msgid "Сервис оплат - временно недоступен, попробуйте позже."
+msgstr "Сервис оплат - временно недоступен, попробуйте позже."
+
+#: api/exceptions/referral_exceptions.py:8
+msgid "Условия кода не подходят вам :("
+msgstr "Условия кода не подходят вам :("
+
+#: api/exceptions/referral_exceptions.py:13
+msgid "Данного кода не существует :("
+msgstr "Данного кода не существует :("
+
+#: api/exceptions/transport_exceptions.py:8
+msgid ""
+"Не удалось соедениться с транспортом. Попробуйте ещё раз, немного позже."
+msgstr "Не удалось соедениться с транспортом. Попробуйте ещё раз, немного позже."
+
+#: api/exceptions/transport_exceptions.py:14
+msgid ""
+"Транспорт не в сети или не подключен к сервису. Пожалуйста, подождите и "
+"повторите запрос."
+msgstr "Транспорт не в сети или не подключен к сервису. Пожалуйста, подождите и повторите запрос."
+
+#: api/exceptions/transport_exceptions.py:20
+msgid ""
+"Извините, сервис временно недоступен. Пожалуйста, попробуйте снова позже или "
+"свяжитесь с нашей службой поддержки."
+msgstr "Извините, сервис временно недоступен. Пожалуйста, попробуйте снова позже или свяжитесь с нашей службой поддержки."
+
+#: api/views/issue.py:44 api/views/ride.py:61
+msgid "Транспорта с данным QR не существует"
+msgstr "Транспорта с данным QR не существует"
+
+#: apps/help/admin.py:19
+msgid "Помощь (контакты и ссылки)"
+msgstr "Помощь (контакты и ссылки)"
+
+#: apps/help/apps.py:7
+msgid "Помощь"
+msgstr "Помощь"
+
+#: apps/help/models.py:6 apps/issues/models.py:26 apps/issues/models.py:43
+msgid "Заголовок"
+msgstr "Заголовок"
+
+#: apps/help/models.py:6 apps/user/models.py:95
+msgid "Тема"
+msgstr "Тема"
+
+#: apps/help/models.py:7
+msgid "Описание"
+msgstr "Описание"
+
+#: apps/help/models.py:10
+msgid "Ответ"
+msgstr "Ответ"
+
+#: apps/help/models.py:11
+msgid "Ответы на частые вопросы"
+msgstr "Ответы на частые вопросы"
+
+#: apps/help/models.py:33
+msgid "Иконка"
+msgstr "Иконка"
+
+#: apps/help/models.py:33
+msgid "(Изображение должно быть 28px x 28px)"
+msgstr "(Изображение должно быть 28px x 28px)"
+
+#: apps/help/models.py:35
+msgid "Текст"
+msgstr "Текст"
+
+#: apps/help/models.py:36
+msgid "Ссылка"
+msgstr "Ссылка"
+
+#: apps/help/models.py:54
+msgid "Контакт"
+msgstr "Контакт"
+
+#: apps/help/models.py:55
+msgid "Контакты"
+msgstr "Контакты"
+
+#: apps/help/models.py:68 apps/help/models.py:69
+msgid "Больше о нас"
+msgstr "Больше о нас"
+
+#: apps/issues/admin.py:15
+msgid "Картинка для поля \"Категория проблемы\""
+msgstr "Картинка для поля \"Категория проблемы\""
+
+#: apps/issues/admin.py:26
+msgid "Картинка для поля \"Тип проблемы\""
+msgstr "Картинка для поля \"Тип проблемы\""
+
+#: apps/issues/admin.py:42
+msgid "Фото транспорта с проблемой"
+msgstr "Фото транспорта с проблемой"
+
+#: apps/issues/apps.py:7 apps/issues/models.py:65
+msgid "Проблемы"
+msgstr "Проблемы"
+
+#: apps/issues/issue_enums.py:6
+msgid "Новая проблема"
+msgstr "Новая проблема"
+
+#: apps/issues/issue_enums.py:7
+msgid "Без поломок"
+msgstr "Без поломок"
+
+#: apps/issues/issue_enums.py:8
+msgid "Поломка подтверждена"
+msgstr "Поломка подтверждена"
+
+#: apps/issues/issue_enums.py:9
+msgid "Ремонт"
+msgstr "Ремонт"
+
+#: apps/issues/issue_enums.py:10
+msgid "Готов к использованию"
+msgstr "Готов к использованию"
+
+#: apps/issues/issue_enums.py:21
+msgid "Нет возможности довезти на парковку"
+msgstr "Нет возможности довезти на парковку"
+
+#: apps/issues/issue_enums.py:22
+msgid "QR не считывается"
+msgstr "QR не считывается"
+
+#: apps/issues/issue_enums.py:23
+msgid "Стандарт"
+msgstr "Стандарт"
+
+#: apps/issues/models.py:26
+msgid "Название категории проблем"
+msgstr "Название категории проблем"
+
+#: apps/issues/models.py:27
+msgid "Картинка проблемы"
+msgstr "Картинка проблемы"
+
+#: apps/issues/models.py:27 apps/issues/models.py:44
+msgid "Картинка"
+msgstr "Картинка"
+
+#: apps/issues/models.py:30 apps/issues/models.py:38
+msgid "Категория проблемы"
+msgstr "Категория проблемы"
+
+#: apps/issues/models.py:31
+msgid "Категории проблем"
+msgstr "Категории проблем"
+
+#: apps/issues/models.py:42 apps/issues/models.py:55
+msgid "Статус проблемы"
+msgstr "Статус проблемы"
+
+#: apps/issues/models.py:43
+msgid "Название типа проблемы"
+msgstr "Название типа проблемы"
+
+#: apps/issues/models.py:44
+msgid "Картинка для типа проблемы"
+msgstr "Картинка для типа проблемы"
+
+#: apps/issues/models.py:47 apps/issues/models.py:56
+msgid "Тип проблемы"
+msgstr "Тип проблемы"
+
+#: apps/issues/models.py:48
+msgid "Типы проблем"
+msgstr "Типы проблем"
+
+#: apps/issues/models.py:57
+msgid "Местонахождение транспорта"
+msgstr "Местонахождение транспорта"
+
+#: apps/issues/models.py:58
+msgid "Сделайте фото поломки"
+msgstr "Сделайте фото поломки"
+
+#: apps/issues/models.py:58
+msgid "Фото поломки"
+msgstr "Фото поломки"
+
+#: apps/issues/models.py:59 apps/ride/admin.py:285 apps/transport/apps.py:7
+#: apps/transport/models.py:137 apps/transport/models.py:368
+msgid "Транспорт"
+msgstr "Транспорт"
+
+#: apps/issues/models.py:60 apps/transport/admin.py:106
+#: apps/transport/models.py:179
+msgid "Автор"
+msgstr "Автор"
+
+#: apps/issues/models.py:61 apps/service/models.py:315
+#: apps/service/models.py:316
+msgid "Другое"
+msgstr "Другое"
+
+#: apps/issues/models.py:64
+msgid "Проблема"
+msgstr "Проблема"
+
+#: apps/payment/admin.py:14
+msgid "Оплата поездок"
+msgstr "Оплата поездок"
+
+#: apps/payment/admin.py:24 apps/payment/models/payment_settings.py:43
+#: apps/payment/models/payment_settings.py:44
+msgid "Абонементы"
+msgstr "Абонементы"
+
+#: apps/payment/admin.py:34
+msgid "Бонусы и штрафы"
+msgstr "Бонусы и штрафы"
+
+#: apps/payment/admin.py:53 apps/payment/admin.py:69
+#, fuzzy
+#| msgid "Итоговый рейт, € / мин"
+msgid "Итоговый рейт, ₴ / мин"
+msgstr "Итоговый рейт, € / мин"
+
+#: apps/payment/admin.py:54 apps/payment/admin.py:70
+msgid "Рассчитывается автоматически"
+msgstr "Рассчитывается автоматически"
+
+#: apps/payment/admin.py:99
+msgid "Тарифы абонемента"
+msgstr "Тарифы абонемента"
+
+#: apps/payment/admin.py:116
+msgid "Бонусы"
+msgstr "Бонусы"
+
+#: apps/payment/apps.py:7
+msgid "Сервис.Тарифы"
+msgstr "Сервис.Тарифы"
+
+#: apps/payment/models/balance.py:23
+msgid "Убедитесь, что это значение меньше либо равно 300000000."
+msgstr "Убедитесь, что это значение меньше либо равно 300000000."
+
+#: apps/payment/models/balance.py:27 apps/payment/models/balance.py:28
+msgid "Баланс"
+msgstr "Баланс"
+
+#: apps/payment/models/balance.py:69 apps/payment/models/balance.py:70
+msgid "Изменения Баланса"
+msgstr "Изменения Баланса"
+
+#: apps/payment/models/card.py:35
+msgid "Payment Verification Code"
+msgstr "Код подтверждения платежа"
+
+#: apps/payment/models/card.py:41
+msgid "Retention"
+msgstr "Удержание"
+
+#: apps/payment/models/card.py:42
+#, fuzzy
+#| msgid "Retention"
+msgid "Retention return"
+msgstr "Удержание"
+
+#: apps/payment/models/card.py:43
+msgid "Сapture"
+msgstr "Захват"
+
+#: apps/payment/models/card.py:45
+msgid "Without Confirmation Purchase"
+msgstr "Покупка без подтверждения"
+
+#: apps/payment/models/card.py:47
+msgid "Without Confirmation Purchase Subscribe"
+msgstr "Покупка без подтверждения Подписаться"
+
+#: apps/payment/models/card.py:49
+msgid "Without Confirmation Retention"
+msgstr "Без подтверждения"
+
+#: apps/payment/models/card.py:50
+msgid "Transaction Completed"
+msgstr "Транзакция завершена"
+
+#: apps/payment/models/card.py:52
+msgid "Transaction Subscription Completed"
+msgstr "Подписка на транзакцию завершена"
+
+#: apps/payment/models/card.py:54
+msgid "Transaction Prepaid Completed"
+msgstr "Предоплаченная транзакция завершена"
+
+#: apps/payment/models/card.py:55
+msgid "Transaction Canceled"
+msgstr "Транзакция отменена"
+
+#: apps/payment/models/card.py:56
+#, fuzzy
+#| msgid "Transaction Canceled"
+msgid "Transaction Failed"
+msgstr "Транзакция отменена"
+
+#: apps/payment/models/card.py:57
+msgid "Payment In New Card"
+msgstr "Оплата новой картой"
+
+#: apps/payment/models/card.py:58
+msgid "None"
+msgstr "Никто"
+
+#: apps/payment/models/card.py:62
+msgid "Уникальный идентификатор ордера в системе"
+msgstr "Уникальный идентификатор ордера в системе"
+
+#: apps/payment/models/card.py:63
+msgid "Успешно"
+msgstr "Успешно"
+
+#: apps/payment/models/card.py:64
+msgid "Айди заказа"
+msgstr "Айди заказа"
+
+#: apps/payment/models/card.py:65
+msgid "Статус код"
+msgstr "Код состояния"
+
+#: apps/payment/models/card.py:66
+msgid "Дата проведения транзакции"
+msgstr "Дата проведения транзакции"
+
+#: apps/payment/models/card.py:67
+msgid "Уникальный платежный идентификатор"
+msgstr "Уникальный платежный идентификатор"
+
+#: apps/payment/models/card.py:68
+msgid "Цена"
+msgstr "Цена"
+
+#: apps/payment/models/card.py:69
+msgid "Валюта"
+msgstr "Валюта"
+
+#: apps/payment/models/card.py:81
+msgid "Url для подтверждения"
+msgstr "Url для подтверждения"
+
+#: apps/payment/models/card.py:82
+msgid "Предавторизированные средства"
+msgstr "Предавторизированные средства"
+
+#: apps/payment/models/card.py:139
+msgid "Номер карты"
+msgstr "Номер карты"
+
+#: apps/payment/models/card.py:142
+msgid "Токен платежной системы"
+msgstr "Токен платежной системы"
+
+#: apps/payment/models/payment_settings.py:20
+msgid "Имя пакета"
+msgstr "Имя пакета"
+
+#: apps/payment/models/payment_settings.py:21
+msgid "Кол-во минут, мин"
+msgstr "Кол-во минут, мин"
+
+#: apps/payment/models/payment_settings.py:21
+#: apps/payment/models/payment_settings.py:22
+#: apps/payment/models/payment_settings.py:38
+#: apps/payment/models/payment_settings.py:39
+msgid "Убедитесь, что это значение меньше либо равно 30000."
+msgstr "Убедитесь, что это значение меньше либо равно 30000."
+
+#: apps/payment/models/payment_settings.py:22
+#: apps/payment/models/payment_settings.py:39
+#, fuzzy
+#| msgid "Стоимость пакета, €"
+msgid "Стоимость пакета, ₴"
+msgstr "Стоимость пакета, €"
+
+#: apps/payment/models/payment_settings.py:23
+#: apps/payment/models/payment_settings.py:40
+msgid "В продаже"
+msgstr "В продаже"
+
+#: apps/payment/models/payment_settings.py:26
+#: apps/payment/models/payment_settings.py:27
+msgid "Предоплата"
+msgstr "Предоплата"
+
+#: apps/payment/models/payment_settings.py:36
+msgid "Название тарифа"
+msgstr "Название тарифа"
+
+#: apps/payment/models/payment_settings.py:37
+msgid "Кол-во дней"
+msgstr "Кол-во дней"
+
+#: apps/payment/models/payment_settings.py:38
+msgid "Кол-во минут в день, мин"
+msgstr "Кол-во минут в день, мин"
+
+#: apps/payment/models/referrals.py:21
+msgid "Ref code"
+msgstr "Код ссылки"
+
+#: apps/payment/models/referrals.py:25
+msgid "Реферальный код"
+msgstr "Реферальный код"
+
+#: apps/payment/models/referrals.py:26
+msgid "Реферальные коды"
+msgstr "Реферальные коды"
+
+#: apps/payment/models/referrals.py:39
+msgid "История использования реферального кода"
+msgstr "История использования реферального кода"
+
+#: apps/payment/models/referrals.py:40
+msgid "История использования реферальных кодов"
+msgstr "История использования реферальных кодов"
+
+#: apps/payment/models/ride.py:11
+msgid "Master Card"
+msgstr "Мастер-карта"
+
+#: apps/payment/models/ride.py:12
+msgid "Visa"
+msgstr "Виза"
+
+#: apps/payment/models/ride.py:13
+msgid "Unknown"
+msgstr "Неизвестный"
+
+#: apps/payment/models/ride.py:14
+msgid "Google Pay Card"
+msgstr ""
+
+#: apps/payment/models/ride.py:15
+msgid "Apple Pay Card"
+msgstr ""
+
+#: apps/payment/payment_status_code.py:5
+msgid "Wrong amount"
+msgstr "Неверная сумма"
+
+#: apps/payment/payment_status_code.py:6
+msgid "Wrong authorization code"
+msgstr "Неверный код авторизации"
+
+#: apps/payment/payment_status_code.py:7
+msgid "Wrong CAVV"
+msgstr "Неправильный CAVV"
+
+#: apps/payment/payment_status_code.py:8
+msgid "Wrong CVV2"
+msgstr "Неверный CVV2"
+
+#: apps/payment/payment_status_code.py:9 apps/payment/payment_status_code.py:19
+msgid "Internal error. Please try again."
+msgstr "Внутренняя ошибка. Пожалуйста, попробуйте еще раз."
+
+#: apps/payment/payment_status_code.py:10
+msgid "Wrong account number"
+msgstr "Неверный номер счета"
+
+#: apps/payment/payment_status_code.py:11
+msgid "Card verification is required."
+msgstr "Требуется верификация карты."
+
+#: apps/payment/payment_status_code.py:12
+msgid "Invalid data. Missed required input fields"
+msgstr "Неверные данные. Пропущены обязательные поля ввода"
+
+#: apps/payment/payment_status_code.py:13
+msgid "Payment card expired"
+msgstr "Срок действия платежной карты истек"
+
+#: apps/payment/payment_status_code.py:14
+msgid "Incorrect refund sum or currency"
+msgstr "Неверная сумма или валюта возврата"
+
+#: apps/payment/payment_status_code.py:15
+msgid "Payment card has invalid status"
+msgstr "Платежная карта имеет неверный статус"
+
+#: apps/payment/payment_status_code.py:16
+msgid "Wrong data used at Info input."
+msgstr "При вводе Info используются неверные данные."
+
+#: apps/payment/payment_status_code.py:17
+#: apps/payment/payment_status_code.py:18
+#: apps/payment/payment_status_code.py:23
+#: apps/payment/payment_status_code.py:25
+#: apps/payment/payment_status_code.py:26
+#: apps/payment/payment_status_code.py:27
+#: apps/payment/payment_status_code.py:28
+#: apps/payment/payment_status_code.py:29
+#: apps/payment/payment_status_code.py:89
+#: apps/payment/payment_status_code.py:91
+#: apps/payment/payment_status_code.py:92
+#: apps/payment/payment_status_code.py:93
+#: apps/payment/payment_status_code.py:95
+#: apps/payment/payment_status_code.py:96
+#: apps/payment/payment_status_code.py:97
+#: apps/payment/payment_status_code.py:101
+#: apps/payment/payment_status_code.py:102
+#: apps/payment/payment_status_code.py:103
+#: apps/payment/payment_status_code.py:104
+#: apps/payment/payment_status_code.py:105
+#: apps/payment/payment_status_code.py:107
+msgid "Internal error"
+msgstr "Внутренняя ошибка"
+
+#: apps/payment/payment_status_code.py:20
+msgid "Wrong card number"
+msgstr "Неверный номер карты"
+
+#: apps/payment/payment_status_code.py:21
+msgid "Insufficient funds"
+msgstr "Недостаточно средств"
+
+#: apps/payment/payment_status_code.py:22
+msgid "Transaction limit exceeded. Try another card."
+msgstr "Превышен лимит транзакции. Попробуйте другую карту."
+
+#: apps/payment/payment_status_code.py:24
+msgid "Transaction amount limit exceeded. Try another card."
+msgstr "Превышен лимит суммы транзакции. Попробуйте другую карту."
+
+#: apps/payment/payment_status_code.py:30
+msgid "Payment card has constraints"
+msgstr "Платежная карта имеет ограничения"
+
+#: apps/payment/payment_status_code.py:31
+msgid "Card not found in wallet for receiving payments."
+msgstr "Карта не найдена в кошельке для приема платежей."
+
+#: apps/payment/payment_status_code.py:32
+msgid "This card payment system is not supported. Please enter another card."
+msgstr ""
+"Эта система оплаты картой не поддерживается. Пожалуйста, введите другую "
+"карту."
+
+#: apps/payment/payment_status_code.py:33
+msgid "Invalid card type."
+msgstr "Неверный тип карты."
+
+#: apps/payment/payment_status_code.py:34
+msgid "This country is not supported. Please enter another card."
+msgstr "Эта страна не поддерживается. Пожалуйста, введите другую карту."
+
+#: apps/payment/payment_status_code.py:35
+#: apps/payment/payment_status_code.py:36
+msgid "Amount of transaction is more or less than the limit."
+msgstr "Сумма транзакции больше или меньше лимита."
+
+#: apps/payment/payment_status_code.py:37
+#: apps/payment/payment_status_code.py:66
+#: apps/payment/payment_status_code.py:70
+#: apps/payment/payment_status_code.py:71
+msgid "Transaction amount limit is exceeded."
+msgstr "Превышен лимит суммы транзакции."
+
+#: apps/payment/payment_status_code.py:38
+msgid "Please, enter sender's another card."
+msgstr "Пожалуйста, введите другую карту отправителя."
+
+#: apps/payment/payment_status_code.py:39
+msgid "No discount found for the transaction."
+msgstr "Скидка на транзакцию не найдена."
+
+#: apps/payment/payment_status_code.py:40
+msgid "Failed to load the wallet."
+msgstr "Не удалось загрузить кошелек."
+
+#: apps/payment/payment_status_code.py:41
+msgid "Invalid verification code."
+msgstr "Неверный код подтверждения."
+
+#: apps/payment/payment_status_code.py:42
+msgid "Additional information is pending. Please, try later."
+msgstr "Ожидается дополнительная информация. Пожалуйста, попробуйте позднее."
+
+#: apps/payment/payment_status_code.py:43
+msgid "Split amount is not equal to transaction amount."
+msgstr "Сумма разделения не равна сумме транзакции."
+
+#: apps/payment/payment_status_code.py:44
+msgid "Transaction is not recurring."
+msgstr "Транзакция не повторяется."
+
+#: apps/payment/payment_status_code.py:45
+msgid "Transaction currency does not match with debit currency."
+msgstr "Валюта транзакции не совпадает с валютой дебета."
+
+#: apps/payment/payment_status_code.py:46
+msgid "Capture amount cannot be more than the transaction amount."
+msgstr "Сумма захвата не может быть больше суммы транзакции."
+
+#: apps/payment/payment_status_code.py:47
+#: apps/payment/payment_status_code.py:59
+msgid "Such order_id already exists in the system."
+msgstr "Такой order_id уже существует в системе."
+
+#: apps/payment/payment_status_code.py:48
+msgid "Parameter is empty."
+msgstr "Параметр пуст."
+
+#: apps/payment/payment_status_code.py:49
+msgid "Phone parameter is empty."
+msgstr "Параметр телефона пуст."
+
+#: apps/payment/payment_status_code.py:50
+msgid "Parameter is not transferred."
+msgstr "Параметр не передается."
+
+#: apps/payment/payment_status_code.py:51
+msgid "Invalid parameter."
+msgstr "Неверный параметр."
+
+#: apps/payment/payment_status_code.py:52
+msgid "Invalid currency. Please use: USD, UAH, RUB, EUR."
+msgstr "Недопустимая валюта. Пожалуйста, используйте: USD, UAH, RUB, EUR."
+
+#: apps/payment/payment_status_code.py:53
+msgid "Invalid phone number."
+msgstr "Неправильный номер телефона."
+
+#: apps/payment/payment_status_code.py:54
+msgid "Invalid card number."
+msgstr "Не верный номер карты."
+
+#: apps/payment/payment_status_code.py:55
+msgid "Card bin is not found."
+msgstr "Корзина для карт не найдена."
+
+#: apps/payment/payment_status_code.py:56
+msgid "Currency exchange rate is not found."
+msgstr "Курс обмена валюты не найден."
+
+#: apps/payment/payment_status_code.py:57
+msgid "Invalid recipient name."
+msgstr "Недопустимое имя получателя."
+
+#: apps/payment/payment_status_code.py:58
+msgid "Daily card usage limit reached."
+msgstr "Достигнут дневной лимит использования карты."
+
+#: apps/payment/payment_status_code.py:60
+msgid "Transaction for this country are forbidden."
+msgstr "Транзакции для этой страны запрещены."
+
+#: apps/payment/payment_status_code.py:61
+msgid "Expired card."
+msgstr "Истек срок действия карты."
+
+#: apps/payment/payment_status_code.py:62
+msgid "Invalid card number"
+msgstr "не верный номер карты"
+
+#: apps/payment/payment_status_code.py:63
+#: apps/payment/payment_status_code.py:64
+msgid "Card does not support such transaction type."
+msgstr "Карта не поддерживает такой тип транзакции."
+
+#: apps/payment/payment_status_code.py:65
+msgid "Insufficient funds."
+msgstr "Недостаточно средств."
+
+#: apps/payment/payment_status_code.py:67
+msgid "Invalid transaction amount."
+msgstr "Неверная сумма транзакции."
+
+#: apps/payment/payment_status_code.py:68
+msgid "Transaction is declined. Please check if the card details are correct."
+msgstr "Транзакция отклонена. Пожалуйста, проверьте правильность данных карты."
+
+#: apps/payment/payment_status_code.py:69
+msgid "OTP confirmation timeout"
+msgstr "Тайм-аут подтверждения OTP"
+
+#: apps/payment/payment_status_code.py:72
+msgid "Invalid card data"
+msgstr "Неверные данные карты"
+
+#: apps/payment/payment_status_code.py:73
+msgid "Privat24 confirmation timeout"
+msgstr "Тайм-аут подтверждения Приват24"
+
+#: apps/payment/payment_status_code.py:74
+msgid "SenderApp confirmation timeout"
+msgstr "Тайм-аут подтверждения SenderApp"
+
+#: apps/payment/payment_status_code.py:75
+msgid "3-D Secure verification timeout"
+msgstr "Тайм-аут проверки 3-D Secure"
+
+#: apps/payment/payment_status_code.py:76
+#: apps/payment/payment_status_code.py:100
+msgid "Timeout"
+msgstr "Тайм-аут"
+
+#: apps/payment/payment_status_code.py:77
+msgid "Session expired"
+msgstr "Сессия истекла"
+
+#: apps/payment/payment_status_code.py:78
+#: apps/payment/payment_status_code.py:86
+msgid "Invalid operation"
+msgstr "Неверная операция"
+
+#: apps/payment/payment_status_code.py:79
+msgid "Invalid input fields"
+msgstr "Недопустимые поля ввода"
+
+#: apps/payment/payment_status_code.py:80
+msgid "Invalid configuration. Please, contact technical support."
+msgstr ""
+"Неверная конфигурация. Пожалуйста, обратитесь в службу технической поддержки."
+
+#: apps/payment/payment_status_code.py:81
+msgid "Transaction rejected"
+msgstr "Транзакция отклонена"
+
+#: apps/payment/payment_status_code.py:82
+msgid "Transaction is rejected by anti-fraud"
+msgstr "Транзакция отклонена антифрод"
+
+#: apps/payment/payment_status_code.py:83
+msgid "Transaction was declined by blacklist"
+msgstr "Транзакция отклонена черным списком"
+
+#: apps/payment/payment_status_code.py:84
+msgid "Card not supported"
+msgstr "Карта не поддерживается"
+
+#: apps/payment/payment_status_code.py:85
+msgid "Failed to create transaction"
+msgstr "Не удалось создать транзакцию"
+
+#: apps/payment/payment_status_code.py:87
+msgid ""
+"The transaction has incorrect attributes or this operation is prohibited."
+msgstr "Транзакция имеет неверные атрибуты или эта операция запрещена."
+
+#: apps/payment/payment_status_code.py:88
+msgid "Payment rejected. Please contact support."
+msgstr "Платеж отклонен. Пожалуйста, свяжитесь со службой поддержки."
+
+#: apps/payment/payment_status_code.py:90
+msgid "Transaction is not supported by provider"
+msgstr "Транзакция не поддерживается провайдером"
+
+#: apps/payment/payment_status_code.py:94
+msgid "Authorization error. Please contact support."
+msgstr "Ошибка авторизации. Пожалуйста, свяжитесь со службой поддержки."
+
+#: apps/payment/payment_status_code.py:98
+msgid "Authorization error. Contact issuer bank"
+msgstr "Ошибка авторизации. Связаться с банком-эмитентом"
+
+#: apps/payment/payment_status_code.py:99
+msgid "This card type is not supported"
+msgstr "Этот тип карты не поддерживается"
+
+#: apps/payment/payment_status_code.py:106
+msgid "Transaction is not supported. Please contact customer support service"
+msgstr ""
+"Транзакция не поддерживается. Пожалуйста, свяжитесь со службой поддержки "
+"клиентов"
+
+#: apps/payment/payment_status_code.py:108
+msgid "Transaction cache data timeout"
+msgstr "Тайм-аут данных кэша транзакций"
+
+#: apps/payment/payment_status_code.py:109
+msgid "Store is blocked"
+msgstr "Магазин заблокирован"
+
+#: apps/payment/payment_status_code.py:110
+msgid "Store is not active"
+msgstr "Магазин не активен"
+
+#: apps/payment/payment_status_code.py:111
+msgid "Wrong request signature"
+msgstr "Неверная подпись запроса"
+
+#: apps/payment/payment_status_code.py:112
+msgid "Order_id is empty"
+msgstr "Order_id пуст."
+
+#: apps/payment/payment_status_code.py:113
+msgid "You are not the agent of the specified store"
+msgstr "Вы не являетесь агентом указанного магазина"
+
+#: apps/payment/payment_status_code.py:114
+msgid "User doesn't have a card with such token."
+msgstr "У пользователя нет карты с таким токеном."
+
+#: apps/payment/payment_status_code.py:115
+msgid "Invalid request url."
+msgstr "Неверный URL-адрес запроса."
+
+#: apps/payment/payment_status_code.py:116
+msgid "Transaction cannot be processed"
+msgstr "Транзакция не может быть обработана"
+
+#: apps/payment/payment_status_code.py:117
+msgid "Receiver didn't set the card to receive transactions."
+msgstr "Получатель не настроил карту на прием транзакций."
+
+#: apps/payment/payment_status_code.py:118
+msgid "Invalid transaction status."
+msgstr "Неверный статус транзакции."
+
+#: apps/payment/payment_status_code.py:119
+msgid "Public_key is not found."
+msgstr "Публичный_ключ не найден."
+
+#: apps/payment/payment_status_code.py:120
+msgid "Transaction is not found."
+msgstr "Транзакция не найдена."
+
+#: apps/payment/payment_status_code.py:121
+msgid "Access error"
+msgstr "Ошибка доступа"
+
+#: apps/payment/payment_status_code.py:122
+msgid "Access to account is blocked."
+msgstr "Доступ к аккаунту заблокирован."
+
+#: apps/payment/payment_status_code.py:123
+msgid "Terminal is not found."
+msgstr "Терминал не найден."
+
+#: apps/payment/payment_status_code.py:124
+msgid "Fee is not found."
+msgstr "Плата не найдена."
+
+#: apps/payment/payment_status_code.py:125
+msgid "Failed to create transaction."
+msgstr "Не удалось создать транзакцию."
+
+#: apps/payment/payment_status_code.py:126
+msgid "Failed to verify a card."
+msgstr "Не удалось проверить карту."
+
+#: apps/payment/payment_status_code.py:127
+msgid "Currency is prohibited."
+msgstr "Валюта запрещена."
+
+#: apps/payment/payment_status_code.py:128
+msgid "Failed to finish the transaction."
+msgstr "Не удалось завершить транзакцию."
+
+#: apps/payment/payment_status_code.py:129
+msgid "Failed to finish the transaction"
+msgstr "Не удалось завершить транзакцию"
+
+#: apps/payment/payment_status_code.py:130
+msgid "Invalid transaction type."
+msgstr "Неверный тип транзакции."
+
+#: apps/payment/payment_status_code.py:131
+msgid "Transaction currency is prohibited."
+msgstr "Валюта транзакции запрещена."
+
+#: apps/payment/payment_status_code.py:132
+msgid "Invalid transaction request signature."
+msgstr "Неверная подпись запроса транзакции."
+
+#: apps/payment/payment_status_code.py:133
+msgid "Action parameter is not sent in request."
+msgstr "Параметр действия не отправляется в запросе."
+
+#: apps/payment/payment_status_code.py:134
+msgid "Callback parameter is not transferred."
+msgstr "Параметр обратного вызова не передается."
+
+#: apps/payment/payment_status_code.py:135
+msgid "This merchant is restricted to call API from this IP."
+msgstr "Этому продавцу запрещено вызывать API с этого IP-адреса."
+
+#: apps/payment/payment_status_code.py:136
+msgid "Card does not support 3-D Secure."
+msgstr "Карта не поддерживает 3-D Secure."
+
+#: apps/payment/payment_status_code.py:137
+msgid "General error during processing."
+msgstr "Общая ошибка при обработке."
+
+#: apps/payment/payment_status_code.py:138
+msgid "Token doesn't belong to this merchant."
+msgstr "Токен не принадлежит этому продавцу."
+
+#: apps/payment/payment_status_code.py:139
+msgid "Received token is inactive."
+msgstr "Полученный токен неактивен."
+
+#: apps/payment/payment_status_code.py:140
+msgid "Token reached the maximum purchase amount."
+msgstr "Токен достиг максимальной суммы покупки."
+
+#: apps/payment/payment_status_code.py:141
+msgid "Token transactions' limit exceeded."
+msgstr "Превышен лимит транзакций с токенами."
+
+#: apps/payment/payment_status_code.py:142
+msgid "Card not supported."
+msgstr "Карта не поддерживается."
+
+#: apps/payment/payment_status_code.py:143
+msgid "Merchant is not allowed preauth."
+msgstr "Продавцу не разрешена предварительная аутентификация."
+
+#: apps/payment/payment_status_code.py:144
+msgid "Acquirer does not support 3-D Secure."
+msgstr "Эквайрер не поддерживает 3-D Secure."
+
+#: apps/payment/payment_status_code.py:145
+msgid "This token does not exist."
+msgstr "Этот токен не существует."
+
+#: apps/payment/payment_status_code.py:146
+msgid "Reached the limit of attempts for this IP."
+msgstr "Достигнут лимит попыток для этого IP."
+
+#: apps/payment/payment_status_code.py:147
+msgid "Session expired."
+msgstr "Срок действия сеанса истек."
+
+#: apps/payment/payment_status_code.py:148
+msgid "Card branch is blocked."
+msgstr "Отделение карты заблокировано."
+
+#: apps/payment/payment_status_code.py:149
+msgid "Card branch daily limit reached."
+msgstr "Достигнут дневной лимит карточного отделения."
+
+#: apps/payment/payment_status_code.py:150
+msgid ""
+"Temporarily closed the P2P transactions from PB cards to foreign banks' "
+"cards."
+msgstr "Временно закрыты P2P-транзакции с карт PB на карты иностранных банков."
+
+#: apps/payment/payment_status_code.py:151
+msgid "Completion limit reached."
+msgstr "Достигнут предел выполнения."
+
+#: apps/payment/payment_status_code.py:152
+msgid "Transaction is declined. Please, try again later."
+msgstr "Транзакция отклонена. Пожалуйста, повторите попытку позже."
+
+#: apps/payment/payment_status_code.py:154
+msgid ""
+"Transaction is declined. Bank did not approve the transaction. Please, "
+"contact the bank."
+msgstr ""
+"Транзакция отклонена. Банк не одобрил операцию. Пожалуйста, свяжитесь с "
+"банком."
+
+#: apps/payment/payment_status_code.py:155
+msgid "Bank did not approve the transaction. Please, contact the bank."
+msgstr "Банк не одобрил операцию. Пожалуйста, свяжитесь с банком."
+
+#: apps/payment/payment_status_code.py:156
+msgid "Invalid parameters or transaction is not allowed."
+msgstr "Недопустимые параметры или транзакция не разрешены."
+
+#: apps/payment/payment_status_code.py:157
+msgid "Merchant is not allowed for making recurring transactions."
+msgstr "Продавцу не разрешено совершать повторяющиеся транзакции."
+
+#: apps/payment/payment_status_code.py:158
+msgid "Transaction is canceled by payer."
+msgstr "Операция отменена плательщиком."
+
+#: apps/payment/payment_status_code.py:159
+msgid "Authorization error. Contact issuer bank."
+msgstr "Ошибка авторизации. Свяжитесь с банком-эмитентом."
+
+#: apps/payment/payment_status_code.py:160
+msgid "ACS Service Unavailable."
+msgstr "Служба ACS недоступна."
+
+#: apps/payment/payment_status_code.py:161
+msgid "The transaction is declined by bank's anti-fraud system."
+msgstr "Транзакция отклонена системой защиты от мошенничества банка."
+
+#: apps/payment/payment_status_code.py:163
+msgid ""
+"The limit for the amount or number of customer payments has been exceeded. "
+"Amount or transaction limit has been exceeded."
+msgstr ""
+"Превышен лимит суммы или количества клиентских платежей. Превышен лимит "
+"суммы или транзакции."
+
+#: apps/payment/payment_status_code.py:164
+msgid "The transaction is rejected by bank's anti-fraud rules."
+msgstr "Транзакция отклонена правилами банка по борьбе с мошенничеством."
+
+#: apps/payment/payment_status_code.py:165
+msgid "Payment card is lost or stolen"
+msgstr "Платежная карта утеряна или украдена"
+
+#: apps/payment/payment_status_code.py:166
+msgid "Transaction was declined by internal blacklist."
+msgstr "Транзакция была отклонена внутренним черным списком."
+
+#: apps/pushes/apps.py:7
+msgid "Пуш-нотификации"
+msgstr "Пуш-нотификации"
+
+#: apps/pushes/models.py:21 apps/pushes/models.py:47
+msgid "push_type"
+msgstr "push_type"
+
+#: apps/pushes/models.py:22
+msgid "Заголовок пуша"
+msgstr "Заголовок пуша"
+
+#: apps/pushes/models.py:23 apps/pushes/models.py:48
+msgid "Тело пуша"
+msgstr "Тело пуша"
+
+#: apps/pushes/models.py:24
+msgid "Справка о пуше"
+msgstr "Справка о пуше"
+
+#: apps/pushes/models.py:27
+msgid "Push-Темплит"
+msgstr "Push-Темплит"
+
+#: apps/pushes/models.py:28
+msgid "Push-Темплиты"
+msgstr "Push-Темплиты"
+
+#: apps/pushes/models.py:31
+msgid "Время бронирование вышло"
+msgstr "Время бронирование вышло"
+
+#: apps/pushes/models.py:32
+msgid "Напоминание о правилах"
+msgstr "Напоминание о правилах"
+
+#: apps/pushes/models.py:33
+msgid "Низкий заряд"
+msgstr "Низкий заряд"
+
+#: apps/pushes/models.py:34
+msgid "Нулевой заряд"
+msgstr "Нулевой заряд"
+
+#: apps/pushes/models.py:35
+msgid "Выезд за зону"
+msgstr "Выезд за зону"
+
+#: apps/pushes/models.py:36
+msgid "Ограничения скорости"
+msgstr "Ограничения скорости"
+
+#: apps/pushes/models.py:37
+msgid "Оплата не прошла"
+msgstr "Оплата не прошла"
+
+#: apps/pushes/models.py:38
+msgid "Оплата успешна"
+msgstr "Оплата успешна"
+
+#: apps/pushes/models.py:39
+msgid "Бонусы за поездку"
+msgstr "Бонусы за поездку"
+
+#: apps/pushes/models.py:41
+msgid "Новость"
+msgstr "Новость"
+
+#: apps/pushes/models.py:50
+msgid "Прочитано ли"
+msgstr "Прочитано ли"
+
+#: apps/pushes/models.py:51
+msgid "Отправлен ли PUSH"
+msgstr "Отправлен ли PUSH"
+
+#: apps/pushes/models.py:56
+msgid "Push нотификаця"
+msgstr "Отправить уведомление"
+
+#: apps/pushes/models.py:57
+msgid "Push нотификации"
+msgstr "Всплывающее уведомление"
+
+#: apps/ride/admin.py:58
+msgid "Нотификация отправлена"
+msgstr "Нотификация отправлена"
+
+#: apps/ride/admin.py:79
+msgid "Поездка завершена без штрафов за парковку"
+msgstr "Поездка завершена без штрафов за парковку"
+
+#: apps/ride/admin.py:84
+msgid "Поездка завершена с штрафами за парковку"
+msgstr "Поездка завершена с штрафами за парковку"
+
+#: apps/ride/admin.py:115
+#, fuzzy
+#| msgid "Парковка запрещена"
+msgid "Парковка отмечена как корректная"
+msgstr "Парковка запрещена"
+
+#: apps/ride/admin.py:124
+msgid "Штраф за парковку начислен"
+msgstr "Штраф за парковку начислен"
+
+#: apps/ride/admin.py:133
+#, fuzzy
+#| msgid "Транпорт пристегнут не верно"
+msgid "Транcпорт пристегнут не верно"
+msgstr "Транспорт пристегнут не верно"
+
+#: apps/ride/admin.py:150
+msgid "Транпорт пристегнут правильно"
+msgstr "Транспорт пристегнут правильно"
+
+#: apps/ride/admin.py:156 apps/ride/admin.py:290
+msgid "Парковочное фото"
+msgstr "Парковочное фото"
+
+#: apps/ride/admin.py:247
+msgid "Расстояние, м"
+msgstr "Расстояние, м"
+
+#: apps/ride/admin.py:254
+#, fuzzy
+#| msgid "Номер телефона"
+msgid "Расстояние с телефона "
+msgstr "Номер телефона"
+
+#: apps/ride/admin.py:259
+msgid "Каллории, ккал"
+msgstr "Калории, ккал"
+
+#: apps/ride/admin.py:270
+msgid "Длительность, ч:мм:сс"
+msgstr "Длительность, ч:мм:сс"
+
+#: apps/ride/admin.py:276 apps/user/models.py:66
+msgid "Пользователь"
+msgstr "Пользователь"
+
+#: apps/ride/admin.py:309
+msgid "Списано по абонементу"
+msgstr "Списано по абонементу"
+
+#: apps/ride/admin.py:314
+msgid "Списано с баланса"
+msgstr "Списано с баланса"
+
+#: apps/ride/admin.py:319
+msgid "Оплачено бонусами"
+msgstr "Оплачено бонусами"
+
+#: apps/ride/admin.py:333
+msgid "К оплате картой"
+msgstr "К оплате картой"
+
+#: apps/ride/admin.py:349
+msgid "Рейт"
+msgstr "Райтт"
+
+#: apps/ride/admin.py:354 apps/service/models.py:220
+#, fuzzy
+#| msgid "Не нулевой старт"
+msgid "Цена за старт"
+msgstr "Не нулевой старт"
+
+#: apps/ride/admin.py:364
+msgid "Штраф за парковку вне зоны"
+msgstr "Штраф за парковку вне зоны"
+
+#: apps/ride/admin.py:374
+msgid "Штраф за нарушение правил парковки"
+msgstr "Штраф за нарушение правил парковки"
+
+#: apps/ride/admin.py:380
+msgid "Оплачено"
+msgstr "Оплачено"
+
+#: apps/ride/admin.py:432
+msgid "Детали"
+msgstr "Детали"
+
+#: apps/ride/admin.py:438 apps/ride/models.py:45 apps/transport/models.py:206
+msgid "Маршрут"
+msgstr "Маршрут"
+
+#: apps/ride/admin.py:441
+msgid "Обработайте поездку"
+msgstr "Обработайте поездку"
+
+#: apps/ride/admin.py:444
+msgid "Завершить поездку"
+msgstr "Завершить поездку"
+
+#: apps/ride/admin.py:447
+msgid "Оплата"
+msgstr "Оплата"
+
+#: apps/ride/admin.py:498
+msgid "Обработано"
+msgstr "Обработано"
+
+#: apps/ride/admin_filters.py:9
+msgid "Обработке"
+msgstr "Обработке"
+
+#: apps/ride/admin_filters.py:26
+msgid "Длительности"
+msgstr "Длительности"
+
+#: apps/ride/admin_filters.py:45
+msgid "Дистанции"
+msgstr "Дистанции"
+
+#: apps/ride/apps.py:7 apps/ride/models.py:191
+msgid "Поездки"
+msgstr "Поездки"
+
+#: apps/ride/enums.py:6
+msgid "Не завершена"
+msgstr "Не завершена"
+
+#: apps/ride/enums.py:7
+msgid "Завершена пользователем"
+msgstr "Завершена пользователем"
+
+#: apps/ride/enums.py:8
+msgid "Завершена оператором"
+msgstr "Завершена оператором"
+
+#: apps/ride/enums.py:9
+msgid "Завершена автоматически (Низкий заряд батареи)"
+msgstr "Завершена автоматически (Низкий заряд батареи)"
+
+#: apps/ride/enums.py:11
+msgid "Parked"
+msgstr "Припаркован"
+
+#: apps/ride/enums.py:23
+msgid "Ожидает проверки администратором"
+msgstr "Ожидает проверки администратором"
+
+#: apps/ride/enums.py:24
+msgid "Припаркован правильно"
+msgstr "Припаркован правильно"
+
+#: apps/ride/enums.py:25
+msgid "Припаркован не правильно"
+msgstr "Припаркован не правильно"
+
+#: apps/ride/enums.py:30
+msgid "Пользователь пытался пристегнуть транспорт"
+msgstr "Пользователь пытался пристегнуть транспорт"
+
+#: apps/ride/enums.py:31
+msgid "Пользователь не пристегивал транспорт"
+msgstr "Пользователь не пристегивал транспорт"
+
+#: apps/ride/enums.py:32
+msgid "Пристегнут правильно"
+msgstr "Пристегнут правильно"
+
+#: apps/ride/enums.py:33
+msgid "Не пристегнут или пристегнут не правильно"
+msgstr "Не пристегнут или пристегнут не правильно"
+
+#: apps/ride/models.py:43 apps/transport/models.py:271
+msgid "Статус"
+msgstr "Статус"
+
+#: apps/ride/models.py:46
+#, fuzzy
+#| msgid "Номер телефона"
+msgid "Маршрут Телефона"
+msgstr "Номер телефона"
+
+#: apps/ride/models.py:47
+#, fuzzy
+#| msgid "Номер телефона"
+msgid "Дистанция телефона"
+msgstr "Номер телефона"
+
+#: apps/ride/models.py:53
+msgid "Finish zone type"
+msgstr "Тип финишной зоны"
+
+#: apps/ride/models.py:54
+msgid "Км"
+msgstr "Км"
+
+#: apps/ride/models.py:190
+msgid "Поездка"
+msgstr "Поездка"
+
+#: apps/service/admin.py:61 apps/transport/admin.py:283
+msgid "Объекты на экране"
+msgstr "Объекты на экране"
+
+#: apps/service/admin.py:66 apps/transport/admin.py:288
+msgid "Выделить объекты на экране"
+msgstr "Выделить объекты на экране"
+
+#: apps/service/admin.py:96 apps/service/models.py:81
+msgid "Активна"
+msgstr "Активный"
+
+#: apps/service/admin.py:99
+msgid "Приостановлена"
+msgstr "Приостановлена"
+
+#: apps/service/admin.py:107
+msgid "Время работы сервиса"
+msgstr "Время работы сервиса"
+
+#: apps/service/admin.py:108
+msgid "Включать фары и габариты"
+msgstr "Включать фары и габариты"
+
+#: apps/service/admin.py:109
+msgid "Скорость транспорта"
+msgstr "Скорость транспорта"
+
+#: apps/service/admin.py:115
+msgid "Бронирование"
+msgstr "Бронирование"
+
+#: apps/service/admin.py:117
+msgid "IOT Настройки самоката"
+msgstr "IOT Настройки самоката"
+
+#: apps/service/admin.py:120
+msgid "Постоянные настройки самоката"
+msgstr "Постоянные настройки самоката"
+
+#: apps/service/admin.py:124
+#, fuzzy
+#| msgid "Настройки обновлены"
+msgid "Настройки велосипеда"
+msgstr "Настройки обновлены"
+
+#: apps/service/apps.py:7
+msgid "Сервис"
+msgstr "Сервис"
+
+#: apps/service/models.py:55
+msgid "Ограничение скорости"
+msgstr "Ограничение скорости"
+
+#: apps/service/models.py:56
+msgid "Парковка запрещена"
+msgstr "Парковка запрещена"
+
+#: apps/service/models.py:57
+msgid "Бонус за парковку"
+msgstr "Бонус за парковку"
+
+#: apps/service/models.py:58
+msgid "Запрет нахождения"
+msgstr "Запрет нахождения"
+
+#: apps/service/models.py:59
+msgid "Доступная территория"
+msgstr "Доступная территория"
+
+#: apps/service/models.py:78
+msgid "Имя зоны"
+msgstr "Имя зоны"
+
+#: apps/service/models.py:79
+msgid "Описание зоны"
+msgstr "Описание зоны"
+
+#: apps/service/models.py:80
+msgid "Тип зоны"
+msgstr "Тип зоны"
+
+#: apps/service/models.py:82
+msgid "Полигон на карте"
+msgstr "Полигон на карте"
+
+#: apps/service/models.py:83
+msgid "Создано в "
+msgstr "Создано в"
+
+#: apps/service/models.py:84
+msgid "Last update at"
+msgstr "Последнее обновление в"
+
+#: apps/service/models.py:87
+msgid "Зоны"
+msgstr "Зоны"
+
+#: apps/service/models.py:88
+msgid "Зона"
+msgstr "Зона"
+
+#: apps/service/models.py:109
+msgid "Название"
+msgstr "Название"
+
+#: apps/service/models.py:109
+msgid "Название промокода"
+msgstr "Название промокода"
+
+#: apps/service/models.py:110 apps/service/models.py:114
+msgid "Промокод"
+msgstr "Промокод"
+
+#: apps/service/models.py:113
+msgid "Промокоды"
+msgstr "Промокоды"
+
+#: apps/service/models.py:130
+msgid "Разрядка транспорта"
+msgstr "Разрядка транспорта"
+
+#: apps/service/models.py:130
+msgid ""
+"Указать при каком проценте заряда транспорт считается неактивным для начала "
+"поездки"
+msgstr ""
+"Указать при каком проценте заряда транспорт считается неактивным для начала "
+"поездки"
+
+#: apps/service/models.py:133
+msgid "Старт поездок с"
+msgstr "Старт поездок с"
+
+#: apps/service/models.py:134 apps/service/models.py:137
+#: apps/service/models.py:140
+msgid "Время указано в UTC+2"
+msgstr "Время указано в UTC+2"
+
+#: apps/service/models.py:136
+msgid "До"
+msgstr "До"
+
+#: apps/service/models.py:139
+msgid "Включить с"
+msgstr "Включить с"
+
+#: apps/service/models.py:150 apps/service/models.py:153
+msgid "Чувствительность акселерометра"
+msgstr "Чувствительность акселерометра"
+
+#: apps/service/models.py:154
+msgid "Возможность самоката собирать о себе информацию и отправлять"
+msgstr "Возможность самоката собирать о себе информацию и отправлять"
+
+#: apps/service/models.py:155
+msgid "Советуется не отключать данную функцию!"
+msgstr "Советуется не отключать данную функцию!"
+
+#: apps/service/models.py:158
+msgid "Интервал получения данных от самоката"
+msgstr "Интервал получения данных от самоката"
+
+#: apps/service/models.py:159
+msgid "От самоката в приложение (Указано в секундах)"
+msgstr "От самоката в приложение (Указано в секундах)"
+
+#: apps/service/models.py:161
+#, fuzzy
+#| msgid "Интервал получения данных от самоката"
+msgid "Интервал получения данных о геопозиции самоката"
+msgstr "Интервал получения данных от самоката"
+
+#: apps/service/models.py:163
+msgid "Интервал обновления данных внутри самоката"
+msgstr "Интервал обновления данных внутри самоката"
+
+#: apps/service/models.py:165
+msgid "Частота опроса датчиков внутри самоката(Указано в секундах)"
+msgstr "Частота опроса датчиков внутри самоката(Указано в секундах)"
+
+#: apps/service/models.py:169
+msgid "Индикация скорости"
+msgstr "Индикация скорости"
+
+#: apps/service/models.py:172
+msgid "Настройка круиз-контроля"
+msgstr "Настройка круиз-контроля"
+
+#: apps/service/models.py:175
+msgid "Настройка режима запуска"
+msgstr "Настройка режима запуска"
+
+#: apps/service/models.py:177
+msgid "Кнопка переключение скоростного режима"
+msgstr "Кнопка переключение скоростного режима"
+
+#: apps/service/models.py:181
+msgid "Максимальная скорость самокатов, км/ч"
+msgstr "Максимальная скорость самокатов, км/ч"
+
+#: apps/service/models.py:184
+#, fuzzy
+#| msgid "Максимальная скорость скутеров в зонах с ограничением скорости, км/ч"
+msgid "Максимальная скорость самокатов в зонах с ограничением скорости, км/ч"
+msgstr "Максимальная скорость скутеров в зонах с ограничением скорости, км/ч"
+
+#: apps/service/models.py:191
+msgid "Максимальная скорость помощи электродвигателя на велосипеде, км/ч"
+msgstr "Максимальная скорость помощи электродвигателя на велосипеде, км/ч"
+
+#: apps/service/models.py:195
+msgid ""
+"Максимальная скорость помощи электродвигателя на велосипеде в зонах с "
+"ограничением скорости, км/ч"
+msgstr ""
+"Максимальная скорость помощи электродвигателя на велосипеде в зонах с "
+"ограничением скорости, км/ч"
+
+#: apps/service/models.py:198
+#, fuzzy
+#| msgid "Интервал получения данных от самоката"
+msgid "Интервал получения данных о геопозиции велосипеда"
+msgstr "Интервал получения данных от самоката"
+
+#: apps/service/models.py:203
+msgid "Длительность бронирования транспорта, сек"
+msgstr "Длительность бронирования транспорта, сек"
+
+#: apps/service/models.py:207
+msgid ""
+"Максимальное кол-во одновременно забронированных единиц транспорта, единицы"
+msgstr ""
+"Максимальное кол-во одновременно забронированных единиц транспорта, единицы"
+
+#: apps/service/models.py:214
+#, fuzzy
+#| msgid "Рейт, € / мин"
+msgid "Рейт, ₴ / мин"
+msgstr "Рейт, € / мин"
+
+#: apps/service/models.py:215
+msgid "Для всех видов транспорта. Во время активной поездки и паузы."
+msgstr "Для всех видов транспорта. Во время активной поездки и паузы."
+
+#: apps/service/models.py:221
+#, fuzzy
+#| msgid "Для всех видов транспорта. Во время активной поездки и паузы."
+msgid "Для всех видов транспорта. Цена за старт."
+msgstr "Для всех видов транспорта. Во время активной поездки и паузы."
+
+#: apps/service/models.py:225
+#, fuzzy
+#| msgid "Поездка не на паузе"
+msgid "Цена за минуту на паузе"
+msgstr "Поездка не на паузе"
+
+#: apps/service/models.py:226
+#, fuzzy
+#| msgid "Для всех видов транспорта. Во время активной поездки и паузы."
+msgid "Для всех видов транспорта. Цена за минуту паузы."
+msgstr "Для всех видов транспорта. Во время активной поездки и паузы."
+
+#: apps/service/models.py:230
+#, fuzzy
+#| msgid "Предавторезированные средства"
+msgid "Сумма удержания средств"
+msgstr "Предавторезированные средства"
+
+#: apps/service/models.py:231
+#, fuzzy
+#| msgid "Для всех видов транспорта. Во время активной поездки и паузы."
+msgid "Для всех видов транспорта. Взымается перед началом поездки"
+msgstr "Для всех видов транспорта. Во время активной поездки и паузы."
+
+#: apps/service/models.py:236
+msgid "Вознаграждение за заполнение личных данных"
+msgstr "Вознаграждение за заполнение личных данных"
+
+#: apps/service/models.py:241
+msgid "Вознаграждение за приглашение по реферальной программе"
+msgstr "Вознаграждение за приглашение по реферальной программе"
+
+#: apps/service/models.py:248
+msgid "Вознаграждение за пристегивание транспорта"
+msgstr "Вознаграждение за пристегивание транспорта"
+
+#: apps/service/models.py:253
+msgid "Парковка в зоне „Бонус за парковку"
+msgstr "Парковка в зоне „Бонус за парковку"
+
+#: apps/service/models.py:260
+msgid "Доп. тариф за парковку в зоне \"Парковка запрещена\""
+msgstr "Доп. тариф за парковку в зоне \"Парковка запрещена\""
+
+#: apps/service/models.py:264
+msgid "Штраф за парковку с нарушением правил"
+msgstr "Штраф за парковку с нарушением правил"
+
+#: apps/service/models.py:268
+msgid "PDF файл политики безопасности"
+msgstr "PDF файл политики безопасности"
+
+#: apps/service/models.py:270
+msgid "PDF файл правил использования"
+msgstr "PDF файл правил использования"
+
+#: apps/service/service_enums.py:18
+msgid "Настройки устанавливаются"
+msgstr "Настройки устанавливаются"
+
+#: apps/service/service_enums.py:19
+msgid "Настройки обновлены"
+msgstr "Настройки обновлены"
+
+#: apps/service/service_enums.py:20
+msgid "Сбой установки"
+msgstr "Сбой установки"
+
+#: apps/service/service_enums.py:23
+msgid "Низкий"
+msgstr "Низкий"
+
+#: apps/service/service_enums.py:24
+msgid "Средний"
+msgstr "Средний"
+
+#: apps/service/service_enums.py:25 apps/transport/enums.py:147
+#: apps/transport/enums.py:152
+msgid "Высокий"
+msgstr "Высокий"
+
+#: apps/service/service_enums.py:28
+msgid "Не установлено"
+msgstr "Не установлено"
+
+#: apps/service/service_enums.py:29
+msgid "Выключить"
+msgstr "Выключить"
+
+#: apps/service/service_enums.py:30
+msgid "Включить"
+msgstr "Включить"
+
+#: apps/service/service_enums.py:33
+msgid "Не нулевой старт"
+msgstr "Не нулевой старт"
+
+#: apps/service/service_enums.py:34
+msgid "Нулевой старт"
+msgstr "Нулевой старт"
+
+#: apps/transport/admin.py:114 apps/user/admin.py:99
+msgid "Изменения"
+msgstr "Изменения"
+
+#: apps/transport/admin.py:164 apps/transport/admin.py:201
+msgid "Фары"
+msgstr "Фары"
+
+#: apps/transport/admin.py:168 apps/transport/admin.py:205
+msgid "Скорость"
+msgstr "Скорость"
+
+#: apps/transport/admin.py:172 apps/transport/admin.py:209
+msgid "Батарея"
+msgstr "Батарея"
+
+#: apps/transport/admin.py:178
+msgid "Инфо о самокате"
+msgstr "Инфо о самокате"
+
+#: apps/transport/admin.py:188 apps/transport/admin.py:231
+msgid "Уровень заряда IOT платы"
+msgstr "Уровень заряда IOT платы"
+
+#: apps/transport/admin.py:215
+msgid "Моторчик"
+msgstr ""
+
+#: apps/transport/admin.py:220
+#, fuzzy
+#| msgid "Велосипед"
+msgid "Инфо о велосипеде"
+msgstr "Велосипед"
+
+#: apps/transport/admin.py:347
+msgid "Транспорт свободен"
+msgstr "Транспорт свободен"
+
+#: apps/transport/admin.py:540
+msgid "Транспорт помечен как предназначеный к перемещению"
+msgstr "Транспорт помечен как предназначеный к перемещению"
+
+#: apps/transport/admin.py:547
+msgid "Транспорт c текущим статусом не может быть помечен для перемещения"
+msgstr "Транспорт c текущим статусом не может быть помечен для перемещения"
+
+#: apps/transport/admin.py:555
+msgid "Простой"
+msgstr "Простой"
+
+#: apps/transport/admin.py:560
+msgid "Заряд"
+msgstr "Заряд"
+
+#: apps/transport/admin.py:568
+msgid "Нельзя изменять транспорт когда он используется"
+msgstr "Нельзя изменять транспорт когда он используется"
+
+#: apps/transport/admin_filters.py:12
+msgid "Простой ТС"
+msgstr "Простой ТС"
+
+#: apps/transport/admin_filters.py:17
+msgid "Больше 2-х часов"
+msgstr "Больше 2-х часов"
+
+#: apps/transport/admin_filters.py:18
+msgid "Больше часа"
+msgstr "Больше часа"
+
+#: apps/transport/admin_filters.py:19
+msgid "Больше 30 минут"
+msgstr "Больше 30 минут"
+
+#: apps/transport/admin_filters.py:20
+msgid "Больше 15 минут"
+msgstr "Больше 15 минут"
+
+#: apps/transport/alarm_enums.py:6
+msgid "Нелегальное перемещение"
+msgstr "Нелегальное перемещение"
+
+#: apps/transport/alarm_enums.py:7
+msgid "Падение"
+msgstr "Падение"
+
+#: apps/transport/alarm_enums.py:8
+msgid "Незаконно снятая сигнализация"
+msgstr "Незаконно снятая сигнализация"
+
+#: apps/transport/alarm_enums.py:10
+msgid "Сигнализация низкого энергопотребления"
+msgstr "Сигнализация низкого энергопотребления"
+
+#: apps/transport/alarm_enums.py:11 apps/transport/alarm_enums.py:14
+msgid "Был поднят"
+msgstr "Был поднят"
+
+#: apps/transport/alarm_enums.py:12
+msgid "Сигнал о незаконном сносе"
+msgstr "Сигнал о незаконном сносе"
+
+#: apps/transport/alarm_enums.py:15
+#, fuzzy
+#| msgid "Не установлено"
+msgid "Восстановление связи"
+msgstr "Не установлено"
+
+#: apps/transport/alarm_enums.py:16
+msgid "Неизвестный случай"
+msgstr ""
+
+#: apps/transport/enums.py:10
+msgid "Активно"
+msgstr "Активно"
+
+#: apps/transport/enums.py:11
+msgid "Зарезервировано"
+msgstr "Зарезервировано"
+
+#: apps/transport/enums.py:12
+msgid "Предавторезированные средства"
+msgstr "Предавторезированные средства"
+
+#: apps/transport/enums.py:13
+msgid "Используется"
+msgstr "Используется"
+
+#: apps/transport/enums.py:15
+msgid "Разрядка"
+msgstr "Разрядка"
+
+#: apps/transport/enums.py:16
+msgid "Поломка"
+msgstr "Поломка"
+
+#: apps/transport/enums.py:17
+msgid "Зарезервировано транспортером"
+msgstr "Зарезервировано транспортером"
+
+#: apps/transport/enums.py:20
+msgid "Перемещается на склад"
+msgstr "Перемещается на склад"
+
+#: apps/transport/enums.py:22
+msgid "Перемещается на точку"
+msgstr "Перемещается на точку"
+
+#: apps/transport/enums.py:24
+msgid "Сервис: Зарядка"
+msgstr "Сервис: Зарядка"
+
+#: apps/transport/enums.py:25
+msgid "Сервис: Ремонт"
+msgstr "Сервис: Ремонт"
+
+#: apps/transport/enums.py:26
+msgid "Сервис: Готов"
+msgstr "Сервис: Готов"
+
+#: apps/transport/enums.py:29
+msgid "Недоступен"
+msgstr "Недоступен"
+
+#: apps/transport/enums.py:30
+msgid "Отключен"
+msgstr "Отключен"
+
+#: apps/transport/enums.py:32
+msgid "К перемещению"
+msgstr "К перемещению"
+
+#: apps/transport/enums.py:33
+msgid "Обращение: неполадка"
+msgstr "Обращение: неполадка"
+
+#: apps/transport/enums.py:34
+msgid "Обращение: парковка"
+msgstr "Обращение: парковка"
+
+#: apps/transport/enums.py:35 apps/transport/models.py:376
+#: apps/transport/models.py:377
+msgid "Сигнализация"
+msgstr "Сигнализация"
+
+#: apps/transport/enums.py:37
+msgid "Разблокирован"
+msgstr "Разблокирован"
+
+#: apps/transport/enums.py:38
+msgid "Заблокирован"
+msgstr "Заблокирован"
+
+#: apps/transport/enums.py:54 apps/transport/models.py:281
+msgid "Самокат"
+msgstr "Самокат"
+
+#: apps/transport/enums.py:55 apps/transport/models.py:338
+msgid "Велосипед"
+msgstr "Велосипед"
+
+#: apps/transport/enums.py:146 apps/transport/enums.py:151
+msgid "Слабый"
+msgstr "Слабый"
+
+#: apps/transport/enums.py:166 apps/transport/enums.py:171
+#, fuzzy
+#| msgid "Отключен"
+msgid "Выключен"
+msgstr "Отключен"
+
+#: apps/transport/enums.py:167 apps/transport/enums.py:172
+#, fuzzy
+#| msgid "Включить"
+msgid "Включён"
+msgstr "Включить"
+
+#: apps/transport/models.py:100
+msgid "Тип транспорта"
+msgstr "Тип транспорта"
+
+#: apps/transport/models.py:102
+msgid "Внутрений код IoT устройства"
+msgstr "Внутрений код IoT устройства"
+
+#: apps/transport/models.py:103
+msgid "QR код"
+msgstr "QR код"
+
+#: apps/transport/models.py:104
+msgid "Qr-code не меньше 6-и символов"
+msgstr "Qr-code не меньше 6-и символов"
+
+#: apps/transport/models.py:106 apps/transport/models.py:180
+#: apps/transport/models.py:236 apps/transport/models.py:373
+msgid "Дата создания"
+msgstr "Дата создания"
+
+#: apps/transport/models.py:107
+msgid "Дата обновления"
+msgstr "Дата обновления"
+
+#: apps/transport/models.py:109
+msgid "Статус транспорта"
+msgstr "Статус транспорта"
+
+#: apps/transport/models.py:111
+msgid "Геолокация"
+msgstr "Геолокация"
+
+#: apps/transport/models.py:138
+msgid "Траснпорт"
+msgstr "Транспорт"
+
+#: apps/transport/models.py:178
+msgid "Проверено администратором"
+msgstr "Проверено администратором"
+
+#: apps/transport/models.py:183
+msgid "Метки к перемещению"
+msgstr "Метки к перемещению"
+
+#: apps/transport/models.py:184
+msgid "Метка к перемещению"
+msgstr "Метка к перемещению"
+
+#: apps/transport/models.py:219 apps/transport/models.py:220
+msgid "История перемещения транспорта"
+msgstr "История перемещения транспорта"
+
+#: apps/transport/models.py:239 apps/transport/models.py:240
+msgid "История изменений статусов"
+msgstr "История изменений статусов"
+
+#: apps/transport/models.py:254 apps/transport/models.py:331
+msgid "Свет фар"
+msgstr "Свет фар"
+
+#: apps/transport/models.py:263 apps/transport/models.py:309
+msgid "Уровень заряда"
+msgstr "Уровень заряда"
+
+#: apps/transport/models.py:264 apps/transport/models.py:328
+msgid "Режим скорости"
+msgstr "Режим скорости"
+
+#: apps/transport/models.py:267 apps/transport/models.py:324
+msgid "Текущая скорость"
+msgstr "Текущая скорость"
+
+#: apps/transport/models.py:269
+msgid "Уровень заряда iot платы"
+msgstr "Уровень заряда iot платы"
+
+#: apps/transport/models.py:270
+msgid "0.1 V"
+msgstr "0.1 В"
+
+#: apps/transport/models.py:273
+msgid "Обновляется в соотв. с времним указаным в IOT настройках!"
+msgstr "Обновляется в соотв. с времним указаным в IOT настройках!"
+
+#: apps/transport/models.py:275 apps/transport/models.py:316
+msgid "Количество спутников"
+msgstr "Количество спутников"
+
+#: apps/transport/models.py:277 apps/transport/models.py:314
+msgid "Чем больше значение тем лучше сигнал. Максимально 32"
+msgstr "Чем больше значение тем лучше сигнал. Максимально 32"
+
+#: apps/transport/models.py:277 apps/transport/models.py:314
+msgid "Сетевой сигнал"
+msgstr "Сетевой сигнал"
+
+#: apps/transport/models.py:282
+msgid "Самокаты"
+msgstr "Самокаты"
+
+#: apps/transport/models.py:311
+#, fuzzy
+#| msgid "Уровень заряда IOT платы"
+msgid "Уровень заряда батареии замка"
+msgstr "Уровень заряда IOT платы"
+
+#: apps/transport/models.py:339
+#, fuzzy
+#| msgid "Велосипед"
+msgid "Велосипеды"
+msgstr "Велосипед"
+
+#: apps/transport/models.py:370
+msgid "Статус сигнализации"
+msgstr "Статус сигнализации"
+
+#: apps/transport/models.py:371
+msgid "Статус сигнализации "
+msgstr "Статус сигнализации"
+
+#: apps/transport/models.py:372
+msgid "Проверена администратором"
+msgstr "Проверена администратором"
+
+#: apps/user/admin.py:36
+msgid "Повторная верификация"
+msgstr "Повторная верификация"
+
+#: apps/user/admin.py:87
+msgid "Источник изменений"
+msgstr "Источник изменений"
+
+#: apps/user/admin.py:133
+msgid "Последний вход"
+msgstr "Последний вход"
+
+#: apps/user/admin.py:142
+msgid "Группы"
+msgstr "Группы"
+
+#: apps/user/admin.py:153
+msgid "Email был успешно отправлен на верификацию"
+msgstr "Email был успешно отправлен на верификацию"
+
+#: apps/user/admin.py:156
+msgid ""
+"Email не был отправлен на верификацию, так как пользователь уже "
+"верифицировал этот email"
+msgstr ""
+"Email не был отправлен на верификацию, так как пользователь уже "
+"верифицировал этот email"
+
+#: apps/user/admin.py:196
+msgid "Оператор"
+msgstr "Оператор"
+
+#: apps/user/admin.py:197
+msgid "Операторы"
+msgstr "Операторы"
+
+#: apps/user/admin.py:230
+msgid "Транспортёр"
+msgstr "Транспортер"
+
+#: apps/user/admin.py:231
+msgid "Транспортёры"
+msgstr "Транспортёры"
+
+#: apps/user/admin.py:264
+msgid "Механик"
+msgstr "Механик"
+
+#: apps/user/admin.py:265
+msgid "Механики"
+msgstr "Механики"
+
+#: apps/user/apps.py:7 apps/user/models.py:67
+msgid "Пользователи"
+msgstr "Пользователи"
+
+#: apps/user/models.py:43
+msgid "Уже использован"
+msgstr "Уже использован"
+
+#: apps/user/models.py:45
+msgid "Истекает срок"
+msgstr "Истекает срок"
+
+#: apps/user/models.py:46
+msgid "Был создан"
+msgstr "Был создан"
+
+#: apps/user/models.py:49
+msgid "Одноразовый пароль"
+msgstr "Одноразовый пароль"
+
+#: apps/user/models.py:50
+msgid "Одноразовые пароли"
+msgstr "Одноразовые пароли"
+
+#: apps/user/models.py:62
+msgid "Номер телефона"
+msgstr "Номер телефона"
+
+#: apps/user/models.py:63
+msgid "email address"
+msgstr "Адрес электронной почты"
+
+#: apps/user/models.py:89
+msgid "Светлая"
+msgstr "Светлая"
+
+#: apps/user/models.py:90
+msgid "Тёмная"
+msgstr "Тёмная"
+
+#: apps/user/models.py:94
+msgid "Язык"
+msgstr "Язык"
+
+#: apps/user/models.py:95
+msgid "Не используется сейчас"
+msgstr "Не используется сейчас"
+
+#: apps/user/models.py:96
+msgid "Дата рождения"
+msgstr "Дата рождения"
+
+#: apps/user/models.py:97
+msgid "Дата удаления"
+msgstr "Дата удаления"
+
+#: apps/user/models.py:101
+msgid "Профиль пользователя"
+msgstr "Профиль пользователя"
+
+#: apps/user/models.py:102
+msgid "Профили пользователей"
+msgstr "Профили пользователей"
+
+#: apps/user/models.py:112
+msgid "Верифицирован"
+msgstr "Верифицирован"
+
+#: apps/user/models.py:125 apps/user/models.py:126
+msgid "Email верификация"
+msgstr "Подтверждение адреса электронной почты"
+
+#: services/rides/rides.py:37
+msgid "Вы уже оплатили этот транспорт. Пожалуйста, выберите другой"
+msgstr "Вы уже оплатили этот транспорт. Пожалуйста, выберите другой"
+
+#: services/rides/rides.py:53
+msgid "Вы не владелец этой поездки"
+msgstr "Вы не владелец этой поездки"
+
+#: services/rides/rides.py:57
+msgid ""
+"Поездка уже закончена. Вы не можете прикрепить фотографию парковки, когда "
+"поездка уже завершена"
+msgstr ""
+"Поездка уже закончена. Вы не можете прикрепить фотографию парковки, когда "
+"поездка уже завершена"
+
+#: services/rides/rides.py:62
+#, python-brace-format
+msgid ""
+"Сейчас мы не работаем по часам. Сервис работает с {start_time} до "
+"{finish_time}"
+msgstr ""
+"Сейчас мы не работаем по часам. Сервис работает с {start_time} до "
+"{finish_time}"
+
+#: services/rides/rides.py:73 services/rides/rides.py:102
+#: services/rides/rides.py:122
+msgid ""
+"Вы уже используете или забронировали максимальное количество перевозок.Вы "
+"можете отменить бронирование или поездку одной из ваших текущих перевозок"
+msgstr ""
+"Вы уже используете или забронировали максимальное количество перевозок.Вы "
+"можете отменить бронирование или поездку одной из ваших текущих перевозок"
+
+#: services/rides/rides.py:79 services/rides/rides.py:89
+msgid "Транспорт, забронированный другим пользователем"
+msgstr "Транспорт, забронированный другим пользователем"
+
+#: services/rides/rides.py:82 services/rides/rides.py:95
+msgid "Транспорт уже используется"
+msgstr "Транспорт уже используется"
+
+#: services/rides/rides.py:86
+msgid "Транспорт не оплачивается пользователем"
+msgstr "Транспорт не оплачивается пользователем"
+
+#: services/rides/rides.py:92
+msgid "Транспорт оплачивает другой пользователь"
+msgstr "Транспорт оплачивает другой пользователь"
+
+#: services/rides/rides.py:108
+msgid "Вы уже забронировали этот транспорт. Пожалуйста, выберите другой"
+msgstr "Вы уже забронировали этот транспорт. Пожалуйста, выберите другой"
+
+#: services/rides/rides.py:112 services/rides/rides.py:131
+msgid "Вы уже пользуетесь этим транспортом. Пожалуйста, выберите другой"
+msgstr "Вы уже пользуетесь этим транспортом. Пожалуйста, выберите другой"
+
+#: services/rides/rides.py:115
+msgid "Вы не можете использовать этот транспорт для поездки."
+msgstr "Вы не можете использовать этот транспорт для поездки."
+
+#: services/rides/rides.py:134
+msgid "Транспорт забронирован не вами."
+msgstr "Транспорт забронирован не вами."
+
+#: services/rides/rides.py:142
+msgid "Вы не предоплачивали транспорт"
+msgstr "Вы не предоплачивали транспорт"
+
+#: services/rides/rides.py:153
+msgid "Не допускается для данного транспорта"
+msgstr "Не допускается для данного транспорта"
+
+#: services/rides/rides.py:157
+msgid "Транспорт, используемый или забронированный другим пользователем"
+msgstr "Транспорт, используемый или забронированный другим пользователем"
+
+#: services/rides/rides.py:166
+msgid "На этой территории нельзя парковать транспорт"
+msgstr "На этой территории нельзя парковать транспорт"
+
+#: services/rides/rides.py:174
+msgid "Вы не можете закончить поездку другого пользователя."
+msgstr "Вы не можете закончить поездку другого пользователя."
+
+#: services/rides/rides.py:176 services/rides/rides.py:184
+msgid "Поездка уже закончена"
+msgstr "Поездка уже закончена"
+
+#: services/rides/rides.py:178
+msgid "Сфотографируйте парковку перед финишем поездки"
+msgstr "Сфотографируйте парковку перед финишем поездки"
+
+#: services/rides/rides.py:182
+msgid "Вы не можете приостановить поездку другого пользователя."
+msgstr "Вы не можете приостановить поездку другого пользователя."
+
+#: services/rides/rides.py:187
+msgid "Поездка уже приостановлена"
+msgstr "Поездка уже приостановлена"
+
+#: services/rides/rides.py:191
+msgid "Вы не можете продолжить поездку другого пользователя."
+msgstr "Вы не можете продолжить поездку другого пользователя."
+
+#: services/rides/rides.py:193
+msgid "Поездка уже завершена. Пожалуйста, создайте новую поездку."
+msgstr "Поездка уже завершена. Пожалуйста, создайте новую поездку."
+
+#: services/rides/rides.py:196
+msgid "Поездка не на паузе"
+msgstr "Поездка не на паузе"
+
+#: services/transport/api_clients/bicycle_client.py:61
+msgid ""
+"Непредвиденная ошибка сервиса. Обратитесь, пожалуйста, в службу поддержки"
+msgstr ""
+
+#: settings/__init__.py:160
+msgid "Russian"
+msgstr "Русский"
+
+#: settings/__init__.py:161
+msgid "Ukrainian"
+msgstr "Украинский"
+
+#: settings/__init__.py:162
+msgid "English"
+msgstr "Английский"
+
+#: settings/__init__.py:163
+msgid "Croatian"
+msgstr "Хорватский"
+
+#: settings/firebase.py:11
+msgid "Firebase Cloud Messaging"
+msgstr "Облачные сообщения Firebase"
+
+#~ msgid "Бонус за парковку начислен"
+#~ msgstr "Бонус за парковку начислен"
+
+#~ msgid "Заблокировать"
+#~ msgstr "Заблокировать"
+
+#~ msgid "Разблокировать"
+#~ msgstr "Разблокировать"
